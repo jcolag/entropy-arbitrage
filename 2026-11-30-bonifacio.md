@@ -38,13 +38,13 @@ Put @diced tomatoes{15%oz%can}, @fruit juice{½%cup} of choice (or water), @drie
 Add @apple cider vinegar{¼%cup} and @hot sauce{½%tsp}, stirring occasionally for ~{2%min}.  Salt and pepper to taste.  Finish out the cook time covered.
 {% endcook %}
 
-I know, it seems like a lot of ingredients for my style of cooking, but I had a flavor in mind and everything on the list either recent or sitting in the pantry.
+I know, it seems like a lot of ingredients for my style of cooking, but I had a flavor in mind and had everything on the list either in recent shopping or sitting in the pantry.
 
 My somewhat ill-advised fruit juice came from someone leaving me "sparkling grape juice" a while back, under the misguided impression that my not drinking alcohol[^HjPdhg] meant that I would want some substitute around, like trying to break an addiction for...something that I never drink, I guess.  Points for trying, really.  Something more sour would've probably worked better for the recipe, but I worked with what I had on-hand, and finally using the grape juice appealed to me, instead of leaving it abandoned in a cabinet.
 
 [^HjPdhg]:  In case anybody wonders, no, I don't have some grand origin story or moralizing assertion, here.  Vaporized alcohol---what I'd call a *smell* if pedants didn't love to point out that alcohol itself has no smell---does give me a mild headache, disinclining me to try having it right up against my nasal passages.  Add in a lack of aggressive peer pressure growing up, and sobriety works fine for me.
 
-For the hot sauce, I had some ancient sriracha---seriously, I probably bought it shortly after the fad, and it has largely turned black and extremely viscous---but somehow still had a kick.
+For the hot sauce, I had some ancient sriracha---seriously, I probably bought it shortly after the fad, and it has largely turned black and extremely viscous---but it somehow still has a kick.
 
 Meanwhile, as I discovered a couple of weeks ago, the rice cooker can pose as a slow cooker, so I used that instead of working out how to cook this on the stove, making the large ingredient list less irritating.
 
