@@ -7,7 +7,7 @@ tags: [free-culture, book-club]
 labels: [arabic, cc-by, film]
 summary: Discussing an Egyptian short film
 thumbnail: /blog/assets/because-of-him.png
-offset: -59%
+offset: -15%
 update: [
   2020-12-05-pratham.md
 ]
